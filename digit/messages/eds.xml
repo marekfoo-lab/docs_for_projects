@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns10:edsMessage xmlns:ns10="http://data.europa.eu/edm/1/ns/forms/EdsMessage#"
+    xmlns="http://data.europa.eu/edm/1/ns/forms/EPOC-FORM_1#"
+    xmlns:ns2="http://www.w3.org/ns/corevocabulary/BasicComponents"
+    xmlns:ns3="http://www.w3.org/ns/corevocabulary/AggregateComponents"
+    xmlns:ns4="http://data.europa.eu/edm/1/ns/eio"
+    xmlns:ns5="http://data.europa.eu/edm/1/ns/codelist/sex"
+    xmlns:ns6="http://data.europa.eu/edm/1/ns/qdt"
+    xmlns:ns7="http://data.europa.eu/edm/1/ns/forms/COMMON-FreeForm#"
+    xmlns:ns8="http://data.europa.eu/edm/1/ns/forms/COMMON-Outcome#"
+    xmlns:ns9="http://data.europa.eu/edm/1/ns/forms/COMMON-RequestForAdditionalInformation#"
+    xmlns:ns11="http://data.europa.eu/edm/1/ns/forms/FO-ANNEXI#"
+    xmlns:ns12="http://data.europa.eu/edm/1/ns/common"
+    xmlns:ns13="http://data.europa.eu/edm/1/ns/forms/FO-DECISION#"
+    xmlns:ns14="http://data.europa.eu/edm/1/ns/forms/CO-ANNEXII#"
+    xmlns:ns15="http://data.europa.eu/edm/1/ns/forms/CO-DECISION#"
+    xmlns:ns16="http://data.europa.eu/edm/1/ns/forms/FO-WITHDRAWAL#"
+    xmlns:ns17="http://data.europa.eu/edm/1/ns/forms/FO-WITHDRAWAL_ACK#"
+    xmlns:ns18="http://data.europa.eu/edm/1/ns/forms/CO-WITHDRAWAL#"
+    xmlns:ns19="http://data.europa.eu/edm/1/ns/forms/CO-WITHDRAWAL_ACK#"
+    xmlns:ns20="http://data.europa.eu/edm/1/ns/forms/EIO-A#"
+    xmlns:ns21="http://data.europa.eu/edm/1/ns/forms/EIO-B#"
+    xmlns:ns22="http://data.europa.eu/edm/1/ns/forms/EIO-C#"
+    xmlns:ns23="http://data.europa.eu/edm/1/ns/epoc"
+    xmlns:ns24="http://data.europa.eu/edm/1/ns/forms/EPOCPR-FORM_2#"
+    xmlns:ns25="http://data.europa.eu/edm/1/ns/forms/EPOC-FORM_3#"
+    xmlns:ns26="http://data.europa.eu/edm/1/ns/forms/EPOCPR-FORM_5#"
+    xmlns:ns27="http://data.europa.eu/edm/1/ns/forms/EPOCPR-FORM_6#"
+    xmlns:ns28="http://data.europa.eu/edm/1/ns/forms/EPOC-GO_TO_COURT_TO_DECIDE#"
+    xmlns:ns29="http://data.europa.eu/edm/1/ns/forms/EPOC-GROUNDS_FOR_REFUSAL#"
+    xmlns:ns30="http://data.europa.eu/edm/1/ns/forms/EPOC-SET_NEW_DEADLINE#"
+    xmlns:ns31="http://data.europa.eu/edm/1/ns/forms/EPOC-UPHOLD_OR_LIFT_DECISION#"
+    xmlns:ns32="http://data.europa.eu/edm/1/ns/forms/EPOC-DATA_HAS_BEEN_PRESERVED#"
+    xmlns:ns33="http://data.europa.eu/edm/1/ns/forms/EPOC-OUTCOME#"
+    xmlns:ns34="http://data.europa.eu/edm/1/ns/forms/MLA-Request#"
+    xmlns:ns35="http://data.europa.eu/edm/1/ns/forms/MLA-Decision#"
+    xmlns:ns36="http://data.europa.eu/edm/1/ns/forms/COMMON-ExceptionalForm#"
+    xmlns:ns37="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_A.XSD#"
+    xmlns:ns38="http://data.europa.eu/edm/1/ns/civil"
+    xmlns:ns39="http://data.europa.eu/edm/1/ns/sod"
+    xmlns:ns40="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_A_WITHDRAWAL.XSD#"
+    xmlns:ns41="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_B.XSD#"
+    xmlns:ns42="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_B_RETRANSMISSION_NOTICE.XSD#"
+    xmlns:ns43="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_B_WITHDRAWAL.XSD#"
+    xmlns:ns44="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_C.XSD#"
+    xmlns:ns45="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_D.XSD#"
+    xmlns:ns46="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_E.XSD#"
+    xmlns:ns47="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_E_REPLY.XSD#"
+    xmlns:ns48="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_F.XSD#"
+    xmlns:ns49="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_G.XSD#"
+    xmlns:ns50="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_H.XSD#"
+    xmlns:ns51="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_I.XSD#"
+    xmlns:ns52="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_J.XSD#"
+    xmlns:ns53="http://data.europa.eu/edm/1/ns/forms/SOD-FORM_K.XSD#"
+    xmlns:ns54="http://data.europa.eu/edm/1/ns/forms/SOD-WITHDRAWAL_ACK.XSD#"
+    xmlns:ns55="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_A.XSD#"
+    xmlns:ns56="http://data.europa.eu/edm/1/ns/toe"
+    xmlns:ns57="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_B.XSD#"
+    xmlns:ns58="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_C.XSD#"
+    xmlns:ns59="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_D.XSD#"
+    xmlns:ns60="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_D_REPLY.XSD#"
+    xmlns:ns61="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_E.XSD#"
+    xmlns:ns62="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_F.XSD#"
+    xmlns:ns63="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_G.XSD#"
+    xmlns:ns64="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_H.XSD#"
+    xmlns:ns65="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_I.XSD#"
+    xmlns:ns66="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_J.XSD#"
+    xmlns:ns67="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_K.XSD#"
+    xmlns:ns68="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_L.XSD#"
+    xmlns:ns69="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_L_DELAY_NOTIFICATION.XSD#"
+    xmlns:ns70="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_L_FORWARD_NOTIFICATION.XSD#"
+    xmlns:ns71="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_M.XSD#"
+    xmlns:ns72="http://data.europa.eu/edm/1/ns/forms/TOE-FORM_N.XSD#"
+    xmlns:ns73="http://data.europa.eu/edm/1/ns/forms/TOE-WITHDRAWAL.XSD#"
+    xmlns:ns74="http://data.europa.eu/edm/1/ns/forms/TOE-WITHDRAWAL_ACK.XSD#"
+    xmlns:ns75="urn:un:unece:uncefact:identifierlist:standard:5:ISO316612A:SecondEdition2006"
+    xmlns:ns76="http://data.ecodex.eu/codelist-EULanguageCode">
+    <ns10:formId>d2f7124d-d728-4419-878e-b68e6dfb6fef</ns10:formId>
+    <ns10:subject>Freezing certificate</ns10:subject>
+    <ns10:form>
+        <ns10:foAnnexI>
+            <ns11:SectionA>
+                <ns11:IssuingState>PL</ns11:IssuingState>
+                <ns11:IssuingAuthority>
+                    <ns12:AuthorityId>
+                        <ns4:NationalId>ca-cri-1</ns4:NationalId>
+                        <ns4:Country>PL</ns4:Country>
+                    </ns12:AuthorityId>
+                    <ns12:NameOfAuthority>CA-CRI-1 BE1 Ministerstwo Sprawiedliwosci (Departament
+                        Współpracy Międzynarodowej i Praw Człowieka)</ns12:NameOfAuthority>
+                    <ns12:Address>Al. Ujazdowskie 11</ns12:Address>
+                    <ns12:TelephoneNumber>48222390870</ns12:TelephoneNumber>
+                    <ns12:FaxNumber>48226280949</ns12:FaxNumber>
+                    <ns12:Email>pk@gov.pl</ns12:Email>
+                </ns11:IssuingAuthority>
+                <ns11:ExecutingState>CZ</ns11:ExecutingState>
+                <ns11:ExecutingAuthority>
+                    <ns12:AuthorityId>
+                        <ns4:NationalId>ca-cri-2</ns4:NationalId>
+                        <ns4:Country>CZ</ns4:Country>
+                    </ns12:AuthorityId>
+                    <ns12:NameOfAuthority>CA-CRI-2 BE2 Krajské státní zastupitelství Praha</ns12:NameOfAuthority>
+                    <ns12:Address>Husova 11</ns12:Address>
+                    <ns12:TelephoneNumber>420222111700</ns12:TelephoneNumber>
+                    <ns12:FaxNumber>420222220075</ns12:FaxNumber>
+                    <ns12:Email>podatelna@ksz.pha.justice.cz</ns12:Email>
+                </ns11:ExecutingAuthority>
+            </ns11:SectionA>
+            <ns11:SectionB>
+                <ns11:IndicationGroundsBeliefRemovalDestructionOfProperty>true</ns11:IndicationGroundsBeliefRemovalDestructionOfProperty>
+                <ns11:GroundsBeliefRemovalDestructionOfProperty>
+                    groundsBeliefRemovalOrDestructionOfProperty</ns11:GroundsBeliefRemovalDestructionOfProperty>
+                <ns11:IndicationInvestigativeOrProceduralNeedsInIssuingState>true</ns11:IndicationInvestigativeOrProceduralNeedsInIssuingState>
+                <ns11:InvestigativeOrProceduralNeedsInIssuingState>
+                    investigativeOrProceduralNeedsInIssuingState</ns11:InvestigativeOrProceduralNeedsInIssuingState>
+                <ns11:IndicationSpecificDateRequested>true</ns11:IndicationSpecificDateRequested>
+                <ns11:SpecificRequestedDate>2028-10-30+01:00</ns11:SpecificRequestedDate>
+                <ns11:IndicationCoordinationNeeded>true</ns11:IndicationCoordinationNeeded>
+                <ns11:GroundsForRequest>indicationCoordinationNeeded</ns11:GroundsForRequest>
+            </ns11:SectionB>
+            <ns11:SectionC>
+                <ns11:AffectedNaturalPerson>
+                    <ns11:Name>Smith</ns11:Name>
+                    <ns11:FirstName>John</ns11:FirstName>
+                    <ns11:OtherRelevantName>Jonathan Michael</ns11:OtherRelevantName>
+                    <ns11:Alias>Johnny, J.M. Smith</ns11:Alias>
+                    <ns11:Sex>MALE</ns11:Sex>
+                    <ns11:Nationality>British</ns11:Nationality>
+                    <ns11:IdentityNumberOrSocialSecurityNumber>AB123456C</ns11:IdentityNumberOrSocialSecurityNumber>
+                    <ns11:TypeAndNumberOfIdentityDocuments>Passport: 123456789</ns11:TypeAndNumberOfIdentityDocuments>
+                    <ns11:DateOfBirth>1985-03-15+01:00</ns11:DateOfBirth>
+                    <ns11:PlaceOfBirthAvailable>true</ns11:PlaceOfBirthAvailable>
+                    <ns11:PlaceOfBirth>London, United Kingdom</ns11:PlaceOfBirth>
+                    <ns11:ResidenceAndOrKnownAddressOrLastKnownAddress>123 Baker Street, London, NW1
+                        6XE, United Kingdom</ns11:ResidenceAndOrKnownAddressOrLastKnownAddress>
+                    <ns11:LanguagesWhichAffectedPersonUnderstands>English, French, Spanish</ns11:LanguagesWhichAffectedPersonUnderstands>
+                    <ns11:PositionInProceedings>
+                        <ns11:PersonAgainstWhomTheFreezingOrderIsDirected>true</ns11:PersonAgainstWhomTheFreezingOrderIsDirected>
+                        <ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>false</ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>
+                    </ns11:PositionInProceedings>
+                </ns11:AffectedNaturalPerson>
+                <ns11:AffectedNaturalPerson>
+                    <ns11:Name>Müller</ns11:Name>
+                    <ns11:FirstName>Anna</ns11:FirstName>
+                    <ns11:OtherRelevantName>Anna-Maria Elisabeth</ns11:OtherRelevantName>
+                    <ns11:Alias>Annie M.</ns11:Alias>
+                    <ns11:Sex>FEMALE</ns11:Sex>
+                    <ns11:Nationality>German</ns11:Nationality>
+                    <ns11:IdentityNumberOrSocialSecurityNumber>DE987654321</ns11:IdentityNumberOrSocialSecurityNumber>
+                    <ns11:TypeAndNumberOfIdentityDocuments>National ID: T220001234</ns11:TypeAndNumberOfIdentityDocuments>
+                    <ns11:DateOfBirth>1990-07-22+02:00</ns11:DateOfBirth>
+                    <ns11:PlaceOfBirthAvailable>true</ns11:PlaceOfBirthAvailable>
+                    <ns11:PlaceOfBirth>Berlin, Germany</ns11:PlaceOfBirth>
+                    <ns11:ResidenceAndOrKnownAddressOrLastKnownAddress>Hauptstraße 45, 10115 Berlin,
+                        Germany</ns11:ResidenceAndOrKnownAddressOrLastKnownAddress>
+                    <ns11:LanguagesWhichAffectedPersonUnderstands>German, English</ns11:LanguagesWhichAffectedPersonUnderstands>
+                    <ns11:PositionInProceedings>
+                        <ns11:PersonAgainstWhomTheFreezingOrderIsDirected>false</ns11:PersonAgainstWhomTheFreezingOrderIsDirected>
+                        <ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>true</ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>
+                    </ns11:PositionInProceedings>
+                </ns11:AffectedNaturalPerson>
+                <ns11:AffectedNaturalPerson>
+                    <ns11:Name>Müller</ns11:Name>
+                    <ns11:FirstName>Anna</ns11:FirstName>
+                    <ns11:OtherRelevantName>Anna-Maria Elisabeth</ns11:OtherRelevantName>
+                    <ns11:Alias>Annie M.</ns11:Alias>
+                    <ns11:Sex>FEMALE</ns11:Sex>
+                    <ns11:Nationality>German</ns11:Nationality>
+                    <ns11:IdentityNumberOrSocialSecurityNumber>DE987654321</ns11:IdentityNumberOrSocialSecurityNumber>
+                    <ns11:TypeAndNumberOfIdentityDocuments>National ID: T220001234</ns11:TypeAndNumberOfIdentityDocuments>
+                    <ns11:DateOfBirth>1990-07-22+02:00</ns11:DateOfBirth>
+                    <ns11:PlaceOfBirthAvailable>true</ns11:PlaceOfBirthAvailable>
+                    <ns11:PlaceOfBirth>Berlin, Germany</ns11:PlaceOfBirth>
+                    <ns11:ResidenceAndOrKnownAddressOrLastKnownAddress>Hauptstraße 45, 10115 Berlin,
+                        Germany</ns11:ResidenceAndOrKnownAddressOrLastKnownAddress>
+                    <ns11:LanguagesWhichAffectedPersonUnderstands>German, English</ns11:LanguagesWhichAffectedPersonUnderstands>
+                    <ns11:PositionInProceedings>
+                        <ns11:PersonAgainstWhomTheFreezingOrderIsDirected>false</ns11:PersonAgainstWhomTheFreezingOrderIsDirected>
+                        <ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>true</ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>
+                    </ns11:PositionInProceedings>
+                </ns11:AffectedNaturalPerson>
+                <ns11:AffectedNaturalPerson>
+                    <ns11:Name>Garcia</ns11:Name>
+                    <ns11:FirstName>Carlos</ns11:FirstName>
+                    <ns11:OtherRelevantName>Carlos Alberto</ns11:OtherRelevantName>
+                    <ns11:Alias>Carlito</ns11:Alias>
+                    <ns11:Sex>MALE</ns11:Sex>
+                    <ns11:Nationality>Spanish</ns11:Nationality>
+                    <ns11:IdentityNumberOrSocialSecurityNumber>ES12345678Z</ns11:IdentityNumberOrSocialSecurityNumber>
+                    <ns11:TypeAndNumberOfIdentityDocuments>DNI: 12345678Z</ns11:TypeAndNumberOfIdentityDocuments>
+                    <ns11:DateOfBirth>1978-11-30+01:00</ns11:DateOfBirth>
+                    <ns11:PlaceOfBirthAvailable>false</ns11:PlaceOfBirthAvailable>
+                    <ns11:ResidenceAndOrKnownAddressOrLastKnownAddress>Calle Mayor 23, 28013 Madrid,
+                        Spain</ns11:ResidenceAndOrKnownAddressOrLastKnownAddress>
+                    <ns11:LanguagesWhichAffectedPersonUnderstands>Spanish, Catalan, English</ns11:LanguagesWhichAffectedPersonUnderstands>
+                    <ns11:PositionInProceedings>
+                        <ns11:PersonAgainstWhomTheFreezingOrderIsDirected>true</ns11:PersonAgainstWhomTheFreezingOrderIsDirected>
+                        <ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>true</ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>
+                    </ns11:PositionInProceedings>
+                </ns11:AffectedNaturalPerson>
+                <ns11:AffectedLegalPerson>
+                    <ns11:Name>Global Technologies Corporation</ns11:Name>
+                    <ns11:LegalForm>Public Limited Company (PLC)</ns11:LegalForm>
+                    <ns11:ShortenedCommonlyUsedOrTradingName>GlobalTech Corp</ns11:ShortenedCommonlyUsedOrTradingName>
+                    <ns11:RegisteredSeat>London, United Kingdom</ns11:RegisteredSeat>
+                    <ns11:RegistrationNumber>GB-12345678</ns11:RegistrationNumber>
+                    <ns11:Address>Tower 42, 25 Old Broad Street, London, EC2N 1HQ, United Kingdom</ns11:Address>
+                    <ns11:NameOfRepresentative>James Anderson</ns11:NameOfRepresentative>
+                    <ns11:PositionInProceedings>
+                        <ns11:PersonAgainstWhomTheFreezingOrderIsDirected>true</ns11:PersonAgainstWhomTheFreezingOrderIsDirected>
+                        <ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>false</ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>
+                    </ns11:PositionInProceedings>
+                </ns11:AffectedLegalPerson>
+                <ns11:AffectedLegalPerson>
+                    <ns11:Name>Global Technologies Corporation</ns11:Name>
+                    <ns11:LegalForm>Public Limited Company (PLC)</ns11:LegalForm>
+                    <ns11:ShortenedCommonlyUsedOrTradingName>GlobalTech Corp</ns11:ShortenedCommonlyUsedOrTradingName>
+                    <ns11:RegisteredSeat>London, United Kingdom</ns11:RegisteredSeat>
+                    <ns11:RegistrationNumber>GB-12345678</ns11:RegistrationNumber>
+                    <ns11:Address>Tower 42, 25 Old Broad Street, London, EC2N 1HQ, United Kingdom</ns11:Address>
+                    <ns11:NameOfRepresentative>James Anderson</ns11:NameOfRepresentative>
+                    <ns11:PositionInProceedings>
+                        <ns11:PersonAgainstWhomTheFreezingOrderIsDirected>true</ns11:PersonAgainstWhomTheFreezingOrderIsDirected>
+                        <ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>false</ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>
+                    </ns11:PositionInProceedings>
+                </ns11:AffectedLegalPerson>
+                <ns11:AffectedLegalPerson>
+                    <ns11:Name>Deutsche Handelsgesellschaft mbH</ns11:Name>
+                    <ns11:LegalForm>Gesellschaft mit beschränkter Haftung (GmbH)</ns11:LegalForm>
+                    <ns11:ShortenedCommonlyUsedOrTradingName>DHG Trading</ns11:ShortenedCommonlyUsedOrTradingName>
+                    <ns11:RegisteredSeat>Frankfurt am Main, Germany</ns11:RegisteredSeat>
+                    <ns11:RegistrationNumber>HRB 98765</ns11:RegistrationNumber>
+                    <ns11:Address>Mainzer Landstraße 250, 60326 Frankfurt am Main, Germany</ns11:Address>
+                    <ns11:NameOfRepresentative>Dr. Klaus Müller</ns11:NameOfRepresentative>
+                    <ns11:PositionInProceedings>
+                        <ns11:PersonAgainstWhomTheFreezingOrderIsDirected>false</ns11:PersonAgainstWhomTheFreezingOrderIsDirected>
+                        <ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>true</ns11:PersonThatOwnsThePropertyCoveredByTheFreezingOrder>
+                    </ns11:PositionInProceedings>
+                </ns11:AffectedLegalPerson>
+                <ns11:LocationOfExecutionOfFO>Opole</ns11:LocationOfExecutionOfFO>
+                <ns11:PrejudicedByOrderThirdParties>big hardwere</ns11:PrejudicedByOrderThirdParties>
+                <ns11:AnyOtherInformationForExecution>other information</ns11:AnyOtherInformationForExecution>
+            </ns11:SectionC>
+            <ns11:SectionD>
+                <ns11:IndicationTheOrderConcernsAmountOfMoney>true</ns11:IndicationTheOrderConcernsAmountOfMoney>
+                <ns11:IndicationTheOrderConcernsSpecificItemsOfProperty>true</ns11:IndicationTheOrderConcernsSpecificItemsOfProperty>
+                <ns11:IndicationTheOrderConcernsPropertyOfEquivalentValue>true</ns11:IndicationTheOrderConcernsPropertyOfEquivalentValue>
+                <ns11:AmountForExecutionInExecutingStateInFigures>30 000 €</ns11:AmountForExecutionInExecutingStateInFigures>
+                <ns11:AmountForExecutionInExecutingStateInWords>thirty thousand euro</ns11:AmountForExecutionInExecutingStateInWords>
+                <ns11:TotalAmountForExecutionInFigures>100 000 €</ns11:TotalAmountForExecutionInFigures>
+                <ns11:TotalAmountForExecutionInWords>one hundred thousand euro</ns11:TotalAmountForExecutionInWords>
+                <ns11:GroundsForBeliefPropertyIncomeOfAffectedPersonInES>affected person has
+                    property</ns11:GroundsForBeliefPropertyIncomeOfAffectedPersonInES>
+                <ns11:DescriptionOfPropertySourceOfIncomeOfAffectedPerson>property description</ns11:DescriptionOfPropertySourceOfIncomeOfAffectedPerson>
+                <ns11:ExactLocationOfPropertySourceOfIncomeOfAffectedPerson>property location</ns11:ExactLocationOfPropertySourceOfIncomeOfAffectedPerson>
+                <ns11:DetailsOfBankAccountOfAffectedPerson>bank details</ns11:DetailsOfBankAccountOfAffectedPerson>
+                <ns11:IndicationSpecificItemsOfPropertyLocatedInExecutingState>true</ns11:IndicationSpecificItemsOfPropertyLocatedInExecutingState>
+                <ns11:IndicationSpecificItemsOPropertyRegisteredInExecutingState>true</ns11:IndicationSpecificItemsOPropertyRegisteredInExecutingState>
+                <ns11:IndicationIssuingAuthorityBelievesPropertyInExecutingState>true</ns11:IndicationIssuingAuthorityBelievesPropertyInExecutingState>
+                <ns11:DescriptionOfItemOfProperty>description of item</ns11:DescriptionOfItemOfProperty>
+                <ns11:LocationOfItemOfProperty>location of item</ns11:LocationOfItemOfProperty>
+                <ns11:OtherRelevantInformation>other info</ns11:OtherRelevantInformation>
+            </ns11:SectionD>
+            <ns11:SectionE>
+                <ns11:GroundsForIssuingFreezingOrder>
+                    <ns11:SummaryOfFactsIncludingDescriptionOfCriminalOffences>summary of the facts
+                        of the case 1</ns11:SummaryOfFactsIncludingDescriptionOfCriminalOffences>
+                    <ns11:StageOfTheInvestigation>investigation in stage one</ns11:StageOfTheInvestigation>
+                    <ns11:GroundsForFreezing>grounds for the freezing</ns11:GroundsForFreezing>
+                    <ns11:OtherRelevantInformation>other relevant information</ns11:OtherRelevantInformation>
+                    <ns11:NatureAndLegalClassificationOfTheCriminalOffences>nature of the offences</ns11:NatureAndLegalClassificationOfTheCriminalOffences>
+                    <ns11:CriminalOffenceMaximumPunishmentOfAtLeastThreeYears>
+                        <ns12:ParticipationInACriminalOrganisation>true</ns12:ParticipationInACriminalOrganisation>
+                        <ns12:Terrorism>false</ns12:Terrorism>
+                        <ns12:TraffickingInHumanBeings>true</ns12:TraffickingInHumanBeings>
+                        <ns12:SexualExploitationOfChildrenAndChildPornography>false</ns12:SexualExploitationOfChildrenAndChildPornography>
+                        <ns12:IllicitTraffickingInNarcoticDrugsAndPsychotropicSubstances>true</ns12:IllicitTraffickingInNarcoticDrugsAndPsychotropicSubstances>
+                        <ns12:IllicitTraffickingInWeaponsMunitionsAndExplosives>false</ns12:IllicitTraffickingInWeaponsMunitionsAndExplosives>
+                        <ns12:Corruption>true</ns12:Corruption>
+                        <ns12:FraudIncludingFraudAndOtherCriminalOffencesAffectingTheUnion>false</ns12:FraudIncludingFraudAndOtherCriminalOffencesAffectingTheUnion>
+                        <ns12:LaunderingOfTheProceedsOfCrime>true</ns12:LaunderingOfTheProceedsOfCrime>
+                        <ns12:CounterfeitingCurrencyIncludingTheEuro>false</ns12:CounterfeitingCurrencyIncludingTheEuro>
+                        <ns12:ComputerRelatedCrime>true</ns12:ComputerRelatedCrime>
+                        <ns12:EnvCrimeIncludingIllicitTraffickingInEndangeredAnimalSpeciesPlantSpeciesAndVarieties>
+                            false</ns12:EnvCrimeIncludingIllicitTraffickingInEndangeredAnimalSpeciesPlantSpeciesAndVarieties>
+                        <ns12:FacilitationOfUnauthorisedEntryAndResidence>true</ns12:FacilitationOfUnauthorisedEntryAndResidence>
+                        <ns12:MurderOrGrievousBodilyInjury>false</ns12:MurderOrGrievousBodilyInjury>
+                        <ns12:IllicitTradeInHumanOrgansAndTissue>true</ns12:IllicitTradeInHumanOrgansAndTissue>
+                        <ns12:KidnappingIllegalRestraintOrHostage>false</ns12:KidnappingIllegalRestraintOrHostage>
+                        <ns12:RacismAndXenophobia>true</ns12:RacismAndXenophobia>
+                        <ns12:OrganisedOrArmedRobbery>false</ns12:OrganisedOrArmedRobbery>
+                        <ns12:IllicitTraffickingInCulturalGoodsAntiquesAndWorksOfArt>true</ns12:IllicitTraffickingInCulturalGoodsAntiquesAndWorksOfArt>
+                        <ns12:Swindling>false</ns12:Swindling>
+                        <ns12:RacketeeringAndExtortion>true</ns12:RacketeeringAndExtortion>
+                        <ns12:CounterfeitingAndPiracyOfProducts>false</ns12:CounterfeitingAndPiracyOfProducts>
+                        <ns12:ForgeryOfAdministrativeDocumentsAndTraffickingTherein>true</ns12:ForgeryOfAdministrativeDocumentsAndTraffickingTherein>
+                        <ns12:ForgeryOfMeansOfPayment>false</ns12:ForgeryOfMeansOfPayment>
+                        <ns12:IllicitTraffickingInHormonalSubstancesAndOtherGrowthPromoters>true</ns12:IllicitTraffickingInHormonalSubstancesAndOtherGrowthPromoters>
+                        <ns12:IllicitTraffickingInNuclearOrRadioactiveMaterials>false</ns12:IllicitTraffickingInNuclearOrRadioactiveMaterials>
+                        <ns12:TraffickingInStolenVehicles>true</ns12:TraffickingInStolenVehicles>
+                        <ns12:Rape>false</ns12:Rape>
+                        <ns12:Arson>true</ns12:Arson>
+                        <ns12:CrimesWithinTheJurisdictionOfTheICC>false</ns12:CrimesWithinTheJurisdictionOfTheICC>
+                        <ns12:UnlawfulSeizureOfAircraftOrShips>true</ns12:UnlawfulSeizureOfAircraftOrShips>
+                        <ns12:Sabotage>false</ns12:Sabotage>
+                    </ns11:CriminalOffenceMaximumPunishmentOfAtLeastThreeYears>
+                    <ns11:AnyOtherRelevantInformation>other relevant info</ns11:AnyOtherRelevantInformation>
+                </ns11:GroundsForIssuingFreezingOrder>
+                <ns11:GroundsForIssuingFreezingOrder>
+                    <ns11:SummaryOfFactsIncludingDescriptionOfCriminalOffences>another summary</ns11:SummaryOfFactsIncludingDescriptionOfCriminalOffences>
+                    <ns11:StageOfTheInvestigation>stage 3</ns11:StageOfTheInvestigation>
+                    <ns11:GroundsForFreezing>grounds</ns11:GroundsForFreezing>
+                    <ns11:OtherRelevantInformation>information</ns11:OtherRelevantInformation>
+                    <ns11:NatureAndLegalClassificationOfTheCriminalOffences>legal classification</ns11:NatureAndLegalClassificationOfTheCriminalOffences>
+                    <ns11:CriminalOffenceMaximumPunishmentOfAtLeastThreeYears>
+                        <ns12:ParticipationInACriminalOrganisation>false</ns12:ParticipationInACriminalOrganisation>
+                        <ns12:Terrorism>true</ns12:Terrorism>
+                        <ns12:TraffickingInHumanBeings>false</ns12:TraffickingInHumanBeings>
+                        <ns12:SexualExploitationOfChildrenAndChildPornography>true</ns12:SexualExploitationOfChildrenAndChildPornography>
+                        <ns12:IllicitTraffickingInNarcoticDrugsAndPsychotropicSubstances>false</ns12:IllicitTraffickingInNarcoticDrugsAndPsychotropicSubstances>
+                        <ns12:IllicitTraffickingInWeaponsMunitionsAndExplosives>true</ns12:IllicitTraffickingInWeaponsMunitionsAndExplosives>
+                        <ns12:Corruption>false</ns12:Corruption>
+                        <ns12:FraudIncludingFraudAndOtherCriminalOffencesAffectingTheUnion>true</ns12:FraudIncludingFraudAndOtherCriminalOffencesAffectingTheUnion>
+                        <ns12:LaunderingOfTheProceedsOfCrime>false</ns12:LaunderingOfTheProceedsOfCrime>
+                        <ns12:CounterfeitingCurrencyIncludingTheEuro>true</ns12:CounterfeitingCurrencyIncludingTheEuro>
+                        <ns12:ComputerRelatedCrime>false</ns12:ComputerRelatedCrime>
+                        <ns12:EnvCrimeIncludingIllicitTraffickingInEndangeredAnimalSpeciesPlantSpeciesAndVarieties>
+                            true</ns12:EnvCrimeIncludingIllicitTraffickingInEndangeredAnimalSpeciesPlantSpeciesAndVarieties>
+                        <ns12:FacilitationOfUnauthorisedEntryAndResidence>false</ns12:FacilitationOfUnauthorisedEntryAndResidence>
+                        <ns12:MurderOrGrievousBodilyInjury>true</ns12:MurderOrGrievousBodilyInjury>
+                        <ns12:IllicitTradeInHumanOrgansAndTissue>false</ns12:IllicitTradeInHumanOrgansAndTissue>
+                        <ns12:KidnappingIllegalRestraintOrHostage>true</ns12:KidnappingIllegalRestraintOrHostage>
+                        <ns12:RacismAndXenophobia>false</ns12:RacismAndXenophobia>
+                        <ns12:OrganisedOrArmedRobbery>true</ns12:OrganisedOrArmedRobbery>
+                        <ns12:IllicitTraffickingInCulturalGoodsAntiquesAndWorksOfArt>false</ns12:IllicitTraffickingInCulturalGoodsAntiquesAndWorksOfArt>
+                        <ns12:Swindling>true</ns12:Swindling>
+                        <ns12:RacketeeringAndExtortion>false</ns12:RacketeeringAndExtortion>
+                        <ns12:CounterfeitingAndPiracyOfProducts>true</ns12:CounterfeitingAndPiracyOfProducts>
+                        <ns12:ForgeryOfAdministrativeDocumentsAndTraffickingTherein>false</ns12:ForgeryOfAdministrativeDocumentsAndTraffickingTherein>
+                        <ns12:ForgeryOfMeansOfPayment>true</ns12:ForgeryOfMeansOfPayment>
+                        <ns12:IllicitTraffickingInHormonalSubstancesAndOtherGrowthPromoters>false</ns12:IllicitTraffickingInHormonalSubstancesAndOtherGrowthPromoters>
+                        <ns12:IllicitTraffickingInNuclearOrRadioactiveMaterials>true</ns12:IllicitTraffickingInNuclearOrRadioactiveMaterials>
+                        <ns12:TraffickingInStolenVehicles>false</ns12:TraffickingInStolenVehicles>
+                        <ns12:Rape>true</ns12:Rape>
+                        <ns12:Arson>false</ns12:Arson>
+                        <ns12:CrimesWithinTheJurisdictionOfTheICC>true</ns12:CrimesWithinTheJurisdictionOfTheICC>
+                        <ns12:UnlawfulSeizureOfAircraftOrShips>false</ns12:UnlawfulSeizureOfAircraftOrShips>
+                        <ns12:Sabotage>true</ns12:Sabotage>
+                    </ns11:CriminalOffenceMaximumPunishmentOfAtLeastThreeYears>
+                    <ns11:AnyOtherRelevantInformation>info</ns11:AnyOtherRelevantInformation>
+                </ns11:GroundsForIssuingFreezingOrder>
+            </ns11:SectionE>
+            <ns11:SectionF>
+                <ns11:IndicationNeedConfidentialityOrderAfterExecution>true</ns11:IndicationNeedConfidentialityOrderAfterExecution>
+                <ns11:NeedConfidentialityAfterExecution>informationMaintenance</ns11:NeedConfidentialityAfterExecution>
+                <ns11:IndicationNeedSpecificFormalitiesAtTimeOfExecution>true</ns11:IndicationNeedSpecificFormalitiesAtTimeOfExecution>
+                <ns11:NeedSpecificFormalitiesAtTimeOfExecution>specificFormalities</ns11:NeedSpecificFormalitiesAtTimeOfExecution>
+            </ns11:SectionF>
+            <ns11:SectionG>
+                <ns11:OtherESFreezingCertificateTransmittedTo>
+                    <ns11:OtherExecutingStateAuthority>
+                        <ns12:AuthorityId>
+                            <ns4:NationalId>ca-cri-1</ns4:NationalId>
+                            <ns4:Country>PL</ns4:Country>
+                        </ns12:AuthorityId>
+                        <ns12:NameOfAuthority>CA-CRI-1 Ministerstwo Sprawiedliwosci (Departament
+                            Współpracy Międzynarodowej i Praw Człowieka)</ns12:NameOfAuthority>
+                        <ns12:Address>Al. Ujazdowskie 11</ns12:Address>
+                        <ns12:TelephoneNumber>48222390870</ns12:TelephoneNumber>
+                        <ns12:FaxNumber>48226280949</ns12:FaxNumber>
+                        <ns12:Email>pk@gov.pl</ns12:Email>
+                    </ns11:OtherExecutingStateAuthority>
+                </ns11:OtherESFreezingCertificateTransmittedTo>
+                <ns11:OtherESFreezingCertificateTransmittedTo>
+                    <ns11:OtherExecutingStateAuthority>
+                        <ns12:AuthorityId>
+                            <ns4:NationalId>ca-cri-1</ns4:NationalId>
+                            <ns4:Country>CZ</ns4:Country>
+                        </ns12:AuthorityId>
+                        <ns12:NameOfAuthority>CA-CRI-1 Krajské státní zastupitelství Ústí nad Labem</ns12:NameOfAuthority>
+                        <ns12:Address>Palác Zdar, Dlouhá 1/12</ns12:Address>
+                        <ns12:TelephoneNumber>420477105900</ns12:TelephoneNumber>
+                        <ns12:FaxNumber>420477105999</ns12:FaxNumber>
+                        <ns12:Email>podatelna@ksz.unl.justice.cz</ns12:Email>
+                    </ns11:OtherExecutingStateAuthority>
+                </ns11:OtherESFreezingCertificateTransmittedTo>
+                <ns11:ReasonsTransmissionOfFreezingCertificateToMoreThanOneES>
+                    <ns11:IndicationDifferentItemsOfPropertyInDifferentExecutingStates>true</ns11:IndicationDifferentItemsOfPropertyInDifferentExecutingStates>
+                    <ns11:IndicationFreezingOfPropertyRequiresActionInMoreExecutingStates>true</ns11:IndicationFreezingOfPropertyRequiresActionInMoreExecutingStates>
+                    <ns11:IndicationValueOfPropertyInAnyOneStateLikelyNotSufficient>true</ns11:IndicationValueOfPropertyInAnyOneStateLikelyNotSufficient>
+                    <ns11:IndicationOfOtherSpecificNeeds>true</ns11:IndicationOfOtherSpecificNeeds>
+                    <ns11:OtherSpecificNeeds>specific needs</ns11:OtherSpecificNeeds>
+                    <ns11:ValueOfAssetsInEachExecutingState>assets value</ns11:ValueOfAssetsInEachExecutingState>
+                    <ns11:ActionToBeTakenInEachExecutingState>action description</ns11:ActionToBeTakenInEachExecutingState>
+                </ns11:ReasonsTransmissionOfFreezingCertificateToMoreThanOneES>
+            </ns11:SectionG>
+            <ns11:SectionH>
+                <ns11:IndicationOfReferenceToOtherOrder>true</ns11:IndicationOfReferenceToOtherOrder>
+                <ns11:ReferenceToEarlierRequest>
+                    <ns11:TypeOfTheOrderOrRequest>Freezing Order Type A</ns11:TypeOfTheOrderOrRequest>
+                    <ns11:DateOfIssue>2023-12-01+01:00</ns11:DateOfIssue>
+                    <ns11:AuthoritiesTheOrderOrRequestWasTransmittedTo>National Court Authority</ns11:AuthoritiesTheOrderOrRequestWasTransmittedTo>
+                    <ns11:IssuingAuthorityReferenceNumber>REF-2023-001</ns11:IssuingAuthorityReferenceNumber>
+                    <ns11:ExecutingAuthoritiesReferenceNumbers>EXE-2023-001</ns11:ExecutingAuthoritiesReferenceNumbers>
+                </ns11:ReferenceToEarlierRequest>
+                <ns11:ReferenceToEarlierRequest>
+                    <ns11:TypeOfTheOrderOrRequest>Freezing Order Type B</ns11:TypeOfTheOrderOrRequest>
+                    <ns11:DateOfIssue>2023-11-15+01:00</ns11:DateOfIssue>
+                    <ns11:AuthoritiesTheOrderOrRequestWasTransmittedTo>Regional Prosecutor Office</ns11:AuthoritiesTheOrderOrRequestWasTransmittedTo>
+                    <ns11:IssuingAuthorityReferenceNumber>REF-2023-002</ns11:IssuingAuthorityReferenceNumber>
+                    <ns11:ExecutingAuthoritiesReferenceNumbers>EXE-2023-002</ns11:ExecutingAuthoritiesReferenceNumbers>
+                </ns11:ReferenceToEarlierRequest>
+            </ns11:SectionH>
+            <ns11:SectionI>
+                <ns11:IndicationFreezingCertificateAccompaniedByConfiscationCertificate>true</ns11:IndicationFreezingCertificateAccompaniedByConfiscationCertificate>
+                <ns11:ReferenceNumberOfConfiscationCertificate>reference number</ns11:ReferenceNumberOfConfiscationCertificate>
+                <ns11:IndicationPropertyToRemainFrozenInESAwaitingCO>true</ns11:IndicationPropertyToRemainFrozenInESAwaitingCO>
+                <ns11:EstimatedDateForSubmissionOfConfiscationCertificate>submission date</ns11:EstimatedDateForSubmissionOfConfiscationCertificate>
+            </ns11:SectionI>
+            <ns11:SectionJ>
+                <ns11:IndicationAlternativeMeasuresAllowedByES>true</ns11:IndicationAlternativeMeasuresAllowedByES>
+                <ns11:MeasuresThatMayBeApplied>measures to apply</ns11:MeasuresThatMayBeApplied>
+            </ns11:SectionJ>
+            <ns11:SectionK>
+                <ns11:IndicationDecisionToRestituteFrozenPropertyToVictim>true</ns11:IndicationDecisionToRestituteFrozenPropertyToVictim>
+                <ns11:DecisionToRestituteFrozenPropertyToVictim>
+                    <ns11:NameOfAuthorityThatIssuedDecision>High Court of Justice</ns11:NameOfAuthorityThatIssuedDecision>
+                    <ns11:DateOfTheDecision>2024-01-15+01:00</ns11:DateOfTheDecision>
+                    <ns11:ReferenceNumberOfTheDecision>REF-2024-001</ns11:ReferenceNumberOfTheDecision>
+                    <ns11:DescriptionOfThePropertyToBeRestituted>Luxury apartment located at 123
+                        Main Street, including all furniture and fixtures</ns11:DescriptionOfThePropertyToBeRestituted>
+                    <ns11:NameOfTheVictim>John Smith</ns11:NameOfTheVictim>
+                    <ns11:AddressOfTheVictim>456 Oak Avenue, London, UK</ns11:AddressOfTheVictim>
+                </ns11:DecisionToRestituteFrozenPropertyToVictim>
+                <ns11:DetailsOfPersonsContestingTheTitle>Property ownership disputed by third party
+                    claiming inheritance rights</ns11:DetailsOfPersonsContestingTheTitle>
+                <ns11:PrejudicedRightsAndAffectedPersons>Jane Doe (claimed heir), ABC Bank (mortgage
+                    holder)</ns11:PrejudicedRightsAndAffectedPersons>
+                <ns11:IndicationDemandForRestitutionOfFrozenPropertyPendingInIS>true</ns11:IndicationDemandForRestitutionOfFrozenPropertyPendingInIS>
+            </ns11:SectionK>
+            <ns11:SectionL>
+                <ns11:IndicationIssuingAuthorityCanProvideInformation>true</ns11:IndicationIssuingAuthorityCanProvideInformation>
+                <ns11:IndicationValidatingAuthorityCanProvideInformation>true</ns11:IndicationValidatingAuthorityCanProvideInformation>
+                <ns11:IndicationSomeOtherAuthorityCanProvideInformation>true</ns11:IndicationSomeOtherAuthorityCanProvideInformation>
+                <ns11:OtherAuthorityThatCanProvideInformation>other</ns11:OtherAuthorityThatCanProvideInformation>
+            </ns11:SectionL>
+            <ns11:SectionM>
+                <ns11:IndicationIssuingAuthorityIsAnotherAuthority>true</ns11:IndicationIssuingAuthorityIsAnotherAuthority>
+                <ns11:IssuingAuthority>
+                    <ns12:AuthorityId>
+                        <ns4:NationalId>ca-cri-1</ns4:NationalId>
+                        <ns4:Country>PL</ns4:Country>
+                    </ns12:AuthorityId>
+                    <ns12:NameOfAuthority>CA-CRI-1 BE1 Ministerstwo Sprawiedliwosci (Departament
+                        Współpracy Międzynarodowej i Praw Człowieka)</ns12:NameOfAuthority>
+                    <ns12:NameOfContactPerson>name</ns12:NameOfContactPerson>
+                    <ns12:PostHeld>postHeld1</ns12:PostHeld>
+                    <ns12:FileNumber>fileNo1</ns12:FileNumber>
+                    <ns12:Address>new street</ns12:Address>
+                    <ns12:TelephoneNumber>554364576767</ns12:TelephoneNumber>
+                    <ns12:FaxNumber>74576526</ns12:FaxNumber>
+                    <ns12:Email>email@email.com</ns12:Email>
+                </ns11:IssuingAuthority>
+                <ns11:ContactPersonForExecutionOfOrder>
+                    <ns11:NameTitleOrganisation>name</ns11:NameTitleOrganisation>
+                    <ns11:Address>address</ns11:Address>
+                    <ns11:EmailTelNo>325326546</ns11:EmailTelNo>
+                </ns11:ContactPersonForExecutionOfOrder>
+                <ns11:SignatureIssuingAuthority>
+                    <ns12:Name>signer</ns12:Name>
+                    <ns12:PostHeld>title</ns12:PostHeld>
+                    <ns12:Date>2024-01-15+01:00</ns12:Date>
+                </ns11:SignatureIssuingAuthority>
+            </ns11:SectionM>
+            <ns11:SectionN>
+                <ns11:IndicationPublicProsecutorValidatedTheFreezingOrder>true</ns11:IndicationPublicProsecutorValidatedTheFreezingOrder>
+                <ns11:ValidatingAuthority>
+                    <ns12:AuthorityId>
+                        <ns4:NationalId>ca-cri-1</ns4:NationalId>
+                        <ns4:Country>PL</ns4:Country>
+                    </ns12:AuthorityId>
+                    <ns12:NameOfAuthority>CA-CRI-1 Ministerstwo Sprawiedliwosci (Departament
+                        Współpracy Międzynarodowej i Praw Człowieka)</ns12:NameOfAuthority>
+                    <ns12:NameOfContactPerson>name</ns12:NameOfContactPerson>
+                    <ns12:PostHeld>postHeld</ns12:PostHeld>
+                    <ns12:FileNumber>fileNo4325245</ns12:FileNumber>
+                    <ns12:Address>new street</ns12:Address>
+                    <ns12:TelephoneNumber>554364576767</ns12:TelephoneNumber>
+                    <ns12:FaxNumber>74576526</ns12:FaxNumber>
+                    <ns12:Email>email@email.com</ns12:Email>
+                </ns11:ValidatingAuthority>
+                <ns11:IndicationValidatingAuthorityIsMainContactPoint>true</ns11:IndicationValidatingAuthorityIsMainContactPoint>
+                <ns11:SignatureAndDetailsOfValidatingAuthority>
+                    <ns12:Name>signer</ns12:Name>
+                    <ns12:PostHeld>title</ns12:PostHeld>
+                    <ns12:Date>2024-01-15+01:00</ns12:Date>
+                </ns11:SignatureAndDetailsOfValidatingAuthority>
+            </ns11:SectionN>
+            <ns11:SectionO>
+                <ns11:CentralAuthority>
+                    <ns12:AuthorityId>
+                        <ns4:NationalId>ca-cri-1</ns4:NationalId>
+                        <ns4:Country>PL</ns4:Country>
+                    </ns12:AuthorityId>
+                    <ns12:NameOfAuthority>CA-CRI-1 Ministerstwo Sprawiedliwosci (Departament
+                        Współpracy Międzynarodowej i Praw Człowieka)</ns12:NameOfAuthority>
+                    <ns12:NameOfContactPerson>name</ns12:NameOfContactPerson>
+                    <ns12:PostHeld>post</ns12:PostHeld>
+                    <ns12:FileNumber>4325245</ns12:FileNumber>
+                    <ns12:Address>new street</ns12:Address>
+                    <ns12:TelephoneNumber>554364576767</ns12:TelephoneNumber>
+                    <ns12:FaxNumber>74576526</ns12:FaxNumber>
+                    <ns12:Email>email@email.com</ns12:Email>
+                </ns11:CentralAuthority>
+            </ns11:SectionO>
+            <ns11:SectionP />
+        </ns10:foAnnexI>
+    </ns10:form>
+    <ns10:senderProtocolVersion>2.0.0</ns10:senderProtocolVersion>
+    <ns10:issuerProtocolVersion>2.0.0</ns10:issuerProtocolVersion>
+    <ns10:globalCaseId>FO-PL-CZ-2026-08-31-0001-2</ns10:globalCaseId>
+    <ns10:uniqueIdentifier>
+        FO-PL-2025-001-01-01FO-PL-2025-001-01-01FO-PL-2025-001-01-01FO-PL-2025-001-01-01FO-PL-2025-001-01-01FO-PL-2025-001-01-01FO-PL-2025-001-01-01FO-PL-2025-001-01-01FO-PL-</ns10:uniqueIdentifier>
+</ns10:edsMessage>
