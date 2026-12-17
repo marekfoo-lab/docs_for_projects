@@ -1,3 +1,6 @@
+Czasami musisz dobrze zrozumiec opcje A, ktorej nie uzyjesz, aby uzyc opcje B, ktora tez musisz upszednio zrozumiec, posilkujac sie opcja A - ME
+
+
 It is a painful thing
 To look at your own trouble and know
 That you yourself and no one else has made it - Sophocles, Ajax

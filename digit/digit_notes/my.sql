@@ -9,5 +9,5 @@ select * from t_legal_case;
 select * from t_form_data;
 
 
-DROP DATABASE `ri-case-dev-mf-cz`;
-CREATE SCHEMA `ri-case-dev-mf-cz` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+DROP DATABASE `ri-case-dev-mf`;
+CREATE SCHEMA `ri-case-dev-mf` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
